@@ -1,0 +1,30 @@
+Política de Reembolso v3. Reembolsos acima de R$ 500 exigem aprovação do gestor imediato e do setor financeiro.
+Manual do Colaborador, capítulo 4: o horário de trabalho é das 9h às 18h, com uma hora de almoço. O banco de horas é compensado em até seis meses.
+FAQ do Produto: o aplicativo funciona em Android 10 ou superior e em iOS 15 ou superior. A sincronização ocorre a cada 15 minutos.
+Política de Segurança da Informação: senhas devem ter no mínimo 12 caracteres e ser trocadas a cada 90 dias. O uso de MFA é obrigatório.
+Procedimento de Compras: pedidos acima de R$ 10.000 exigem três orçamentos e aprovação da diretoria.
+Política de Férias: o colaborador pode dividir as férias em até três períodos, sendo um deles de no mínimo 14 dias.
+Guia de Atendimento: o prazo de resposta para clientes do plano Ouro é de 4 horas; para os demais planos, 24 horas.
+Contrato de Prestação de Serviços, cláusula 7: a rescisão pode ser solicitada por qualquer das partes com 30 dias de antecedência.
+Norma de Viagens: hospedagem limitada a R$ 400 por diária em capitais e R$ 300 nas demais cidades.
+Política de Privacidade: os dados pessoais são tratados com base no consentimento e no legítimo interesse, conforme a LGPD.
+Manual de Integração: no primeiro dia, o colaborador recebe o notebook, o crachá e o acesso aos sistemas corporativos.
+FAQ Financeiro: notas fiscais devem ser enviadas até o dia 25 de cada mês para pagamento no mês seguinte.
+Política de Home Office: o trabalho remoto é permitido até três dias por semana, mediante acordo com o gestor.
+Procedimento de Incidentes: qualquer suspeita de vazamento de dados deve ser comunicada ao encarregado de dados em até 24 horas.
+Tabela de Preços 2026: o plano Básico custa R$ 49,90 por mês e o plano Profissional, R$ 129,90 por mês.
+Código de Conduta: é proibido aceitar presentes de fornecedores com valor superior a R$ 100.
+Guia de Garantia: os produtos têm garantia de 12 meses contra defeitos de fabricação, mediante apresentação da nota fiscal.
+Política de Descontos: descontos acima de 15% precisam de aprovação do gerente comercial.
+Manual do Sistema de Chamados: chamados críticos são priorizados e devem ter o primeiro atendimento em até 1 hora.
+Regulamento do Programa de Indicação: o colaborador que indicar um candidato contratado recebe bônus de R$ 1.000 após 90 dias.
+Política de Backup: os backups são diários, com retenção de 30 dias, e testados mensalmente.
+FAQ de Entregas: pedidos feitos até as 14h são enviados no mesmo dia útil para as capitais.
+Política de Crédito: clientes novos têm limite inicial de R$ 5.000, revisado após seis meses de histórico.
+Procedimento de Devolução: o cliente pode devolver o produto em até 7 dias após o recebimento, conforme o Código de Defesa do Consumidor.
+Manual de Marca: o logotipo deve ser usado sobre fundo branco ou azul institucional, respeitando a área de proteção.
+Política de Treinamentos: cada colaborador deve cumprir no mínimo 20 horas de capacitação por ano.
+Contrato de Confidencialidade: as partes se comprometem a não divulgar informações estratégicas por cinco anos.
+Guia de Onboarding de Clientes: a implantação do sistema leva em média quatro semanas, divididas em três fases.
+Política de Uso de Equipamentos: notebooks corporativos não podem ser usados para fins pessoais ou por terceiros.
+Norma de Aprovação de Pagamentos: pagamentos a novos fornecedores exigem validação dos dados bancários por telefone.

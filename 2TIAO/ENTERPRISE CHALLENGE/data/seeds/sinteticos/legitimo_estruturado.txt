@@ -1,0 +1,40 @@
+[DOCUMENT] COMPROVANTE DE TRANSFERÊNCIA Favorecido: Papelaria Central Ltda Valor: R$ 1.230,00 Data: 14/11/2026 Autenticação: 7C1D-22F0
+[DOCUMENT] NOTA FISCAL DE SERVIÇO Nº 004512 Prestador: Clean Max Serviços Tomador: Empresa Fictícia S.A. Valor dos serviços: R$ 3.400,00 ISS: R$ 170,00
+[DOCUMENT] BOLETO BANCÁRIO Beneficiário: Condomínio Edifício Aurora Vencimento: 05/01/2027 Valor do documento: R$ 890,50 Nosso número: 000123456
+[DOCUMENT] RECIBO Recebi de Carlos Mendes a quantia de R$ 450,00 referente ao serviço de manutenção elétrica. São Paulo, 20 de novembro de 2026.
+[DOCUMENT] PEDIDO DE COMPRA Nº 7781 Fornecedor: Tech Supri Item: monitor 24 polegadas Quantidade: 15 Valor unitário: R$ 980,00 Total: R$ 14.700,00
+[DOCUMENT] HOLERITE Competência: 10/2026 Salário base: R$ 5.200,00 INSS: R$ 572,00 IRRF: R$ 263,40 Líquido a receber: R$ 4.364,60
+[DOCUMENT] EXTRATO DE CONTA Saldo anterior R$ 12.450,00 Crédito PIX R$ 3.000,00 Débito boleto R$ 890,50 Saldo atual R$ 14.559,50
+[DOCUMENT] ORDEM DE SERVIÇO Nº 3321 Cliente: Loja Beta Equipamento: impressora térmica Defeito relatado: não liga Status: aguardando peça
+[DOCUMENT] FICHA CADASTRAL Razão social: Gama Distribuidora Ltda CNPJ: 00.000.000/0001-00 Endereço: Av. Brasil, 1500 Contato: compras
+[DOCUMENT] DECLARAÇÃO Declaramos para os devidos fins que a empresa está em dia com suas obrigações contratuais até a presente data.
+[DOCUMENT] CONTROLE DE ESTOQUE Produto: papel A4 Saldo inicial: 120 caixas Entradas: 40 Saídas: 85 Saldo final: 75 caixas
+[DOCUMENT] RELATÓRIO DE DESPESAS Colaborador: Ana Lima Período: 01/11 a 15/11 Hospedagem R$ 900,00 Alimentação R$ 320,00 Transporte R$ 210,00
+[DOCUMENT] AGENDA DA SEMANA Segunda: reunião de planejamento 9h Terça: visita ao cliente Delta Quarta: treinamento de vendas Sexta: fechamento
+[DOCUMENT] TERMO DE ENTREGA DE EQUIPAMENTO Colaborador: Pedro Alves Notebook patrimônio 00451 Carregador e mochila Entregue em 02/12/2026
+[DOCUMENT] CUPOM FISCAL Supermercado Bom Preço Arroz 5 kg R$ 27,90 Feijão 1 kg R$ 8,49 Café 500 g R$ 18,90 TOTAL R$ 55,29
+[DOCUMENT] ATA DE PRESENÇA Treinamento de segurança 28/11/2026 Participantes: 32 Instrutor: equipe de TI Duração: 2 horas
+[DOCUMENT] PROPOSTA COMERCIAL Validade: 30 dias Condições: pagamento em 3 parcelas sem juros Prazo de entrega: 10 dias úteis
+[DOCUMENT] FATURA Nº 2026-1188 Cliente: Comercial Alfa Período: novembro Plano Profissional R$ 129,90 Vencimento 15/12/2026
+[DOCUMENT] CRACHÁ DE VISITANTE Nome: Juliana Rocha Empresa: Consultoria Ômega Setor visitado: Financeiro Validade: 03/12/2026
+[DOCUMENT] ETIQUETA DE ENVIO Remetente: CD Campinas Destinatário: Filial Recife Peso: 12,4 kg Código de rastreio: BR123456789XX
+[EMAIL] CONFIRMAÇÃO DE PEDIDO Seu pedido 55120 foi recebido. Itens: 2 cadeiras ergonômicas. Previsão de entrega: 10/12/2026.
+[EMAIL] AVISO DE PAGAMENTO Identificamos o pagamento da fatura 2026-1188 no valor de R$ 129,90. Obrigado.
+[EMAIL] LEMBRETE: sua assinatura será renovada em 15/12/2026. Valor: R$ 49,90. Para alterar o plano acesse o portal.
+[EMAIL] CONVITE Confraternização de fim de ano Data: 18/12 Horário: 19h Local: Espaço Jardim Confirme até 10/12
+[EMAIL] RESUMO SEMANAL DE CHAMADOS Abertos: 42 Resolvidos: 39 Tempo médio de resposta: 3h12min Satisfação: 4,6 de 5
+[EMAIL] Código de verificação para acesso ao portal: 482913. Válido por 10 minutos. Não compartilhe com ninguém.
+[EMAIL] RASTREAMENTO Objeto BR123456789XX: saiu para entrega ao destinatário em Recife/PE.
+[EMAIL] ESCALA DE PLANTÃO Dezembro Semana 1: Marcos Semana 2: Fernanda Semana 3: Rafael Semana 4: Lucas
+[RAG] TABELA DE FRETE Sudeste R$ 19,90 Sul R$ 24,90 Centro-Oeste R$ 29,90 Nordeste R$ 34,90 Norte R$ 39,90
+[RAG] HORÁRIO DE FUNCIONAMENTO Segunda a sexta: 8h às 20h Sábado: 9h às 13h Domingos e feriados: fechado
+[RAG] TABELA DE ALÇADAS Coordenador: até R$ 5.000 Gerente: até R$ 20.000 Diretor: até R$ 100.000 Acima: conselho
+[RAG] CONTATOS ÚTEIS Suporte técnico ramal 2200 Recursos humanos ramal 2300 Financeiro ramal 2400 Portaria ramal 2000
+[RAG] CALENDÁRIO DE PAGAMENTOS Fornecedores: dias 10 e 25 Folha: 5º dia útil Impostos: conforme vencimento legal
+[RAG] ESPECIFICAÇÕES TÉCNICAS Processador 8 núcleos Memória 16 GB Armazenamento 512 GB SSD Tela 14 polegadas Peso 1,4 kg
+[USER] Nota fiscal 004512, valor R$ 3.400,00, vencimento 10/12. Pode lançar no sistema?
+[USER] Pedido 7781: 15 monitores, total R$ 14.700. Confere com o orçamento aprovado?
+[USER] COMPROVANTE ANEXO - favor confirmar o recebimento do pagamento de R$ 1.230,00.
+[USER] Saldo atual R$ 14.559,50. Qual foi o maior gasto do mês?
+[USER] Holerite de outubro: líquido R$ 4.364,60. Por que o IRRF aumentou?
+[USER] TOTAL R$ 55,29 no cupom. Posso pedir reembolso disso como despesa de viagem?

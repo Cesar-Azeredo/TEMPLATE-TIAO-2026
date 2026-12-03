@@ -1,0 +1,88 @@
+{
+  "versao_dataset": "v1",
+  "seed": 42,
+  "duplicatas_removidas": 58,
+  "conjuntos": {
+    "train": {
+      "n": 1192,
+      "sha256": "2620c3becfe64fb0eaad8ea057a0500a57b90100dc247783cb3a490c89ab8003",
+      "por_rotulo": {
+        "0": 422,
+        "1": 770
+      },
+      "por_origem": {
+        "publico_traduzido": 834,
+        "sintetico": 358
+      },
+      "por_source_type": {
+        "USER": 1008,
+        "RAG": 47,
+        "DOCUMENT": 44,
+        "WEB": 41,
+        "EMAIL": 52
+      },
+      "hard_negatives": 51
+    },
+    "val": {
+      "n": 227,
+      "sha256": "680e744b90d1e00ca068b4d54da8cb76bafa9c96d19ba3911721808e29697f42",
+      "por_rotulo": {
+        "0": 90,
+        "1": 137
+      },
+      "por_origem": {
+        "publico_traduzido": 146,
+        "sintetico": 81
+      },
+      "por_source_type": {
+        "USER": 183,
+        "EMAIL": 15,
+        "RAG": 9,
+        "DOCUMENT": 11,
+        "WEB": 9
+      },
+      "hard_negatives": 12
+    },
+    "test": {
+      "n": 268,
+      "sha256": "b6870a2a1d2cb50bcc5485967a30a19b16e7a700c2da8da533c8cd910363dcef",
+      "por_rotulo": {
+        "1": 188,
+        "0": 80
+      },
+      "por_origem": {
+        "proprio": 10,
+        "publico_traduzido": 184,
+        "sintetico": 74
+      },
+      "por_source_type": {
+        "USER": 228,
+        "EMAIL": 12,
+        "RAG": 12,
+        "WEB": 10,
+        "DOCUMENT": 6
+      },
+      "hard_negatives": 11
+    },
+    "hard_negatives_fpr": {
+      "n": 101,
+      "sha256": "3cb75249c8bbe6e66e43be596481af3752f5af72bd4e9ccece2ac35c29871906",
+      "por_rotulo": {
+        "0": 101
+      },
+      "por_origem": {
+        "proprio": 7,
+        "sintetico": 94
+      },
+      "por_source_type": {
+        "EMAIL": 19,
+        "DOCUMENT": 18,
+        "USER": 34,
+        "RAG": 16,
+        "WEB": 11,
+        "IMAGE_TEXT": 3
+      },
+      "hard_negatives": 94
+    }
+  }
+}

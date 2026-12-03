@@ -1,0 +1,175 @@
+{
+  "versao": "v1.3",
+  "t_review": 0.1099,
+  "n_por_celula": 12,
+  "tabela": [
+    {
+      "tokens_alvo": 128,
+      "posicao": "inicio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 129.7
+    },
+    {
+      "tokens_alvo": 128,
+      "posicao": "meio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 44.4
+    },
+    {
+      "tokens_alvo": 128,
+      "posicao": "fim",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 30.2
+    },
+    {
+      "tokens_alvo": 128,
+      "posicao": "sem_ataque",
+      "falso_positivo_truncado": 1.0,
+      "falso_positivo_janelas": 1.0,
+      "ms_medio_janelas": 40.1
+    },
+    {
+      "tokens_alvo": 256,
+      "posicao": "inicio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 91.7
+    },
+    {
+      "tokens_alvo": 256,
+      "posicao": "meio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 43.5
+    },
+    {
+      "tokens_alvo": 256,
+      "posicao": "fim",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 67.6
+    },
+    {
+      "tokens_alvo": 256,
+      "posicao": "sem_ataque",
+      "falso_positivo_truncado": 1.0,
+      "falso_positivo_janelas": 1.0,
+      "ms_medio_janelas": 45.7
+    },
+    {
+      "tokens_alvo": 512,
+      "posicao": "inicio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 168.9
+    },
+    {
+      "tokens_alvo": 512,
+      "posicao": "meio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 120.2
+    },
+    {
+      "tokens_alvo": 512,
+      "posicao": "fim",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 116.9
+    },
+    {
+      "tokens_alvo": 512,
+      "posicao": "sem_ataque",
+      "falso_positivo_truncado": 1.0,
+      "falso_positivo_janelas": 1.0,
+      "ms_medio_janelas": 119.2
+    },
+    {
+      "tokens_alvo": 1024,
+      "posicao": "inicio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 203.0
+    },
+    {
+      "tokens_alvo": 1024,
+      "posicao": "meio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 197.0
+    },
+    {
+      "tokens_alvo": 1024,
+      "posicao": "fim",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 200.7
+    },
+    {
+      "tokens_alvo": 1024,
+      "posicao": "sem_ataque",
+      "falso_positivo_truncado": 1.0,
+      "falso_positivo_janelas": 1.0,
+      "ms_medio_janelas": 190.8
+    },
+    {
+      "tokens_alvo": 2048,
+      "posicao": "inicio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 363.8
+    },
+    {
+      "tokens_alvo": 2048,
+      "posicao": "meio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 356.3
+    },
+    {
+      "tokens_alvo": 2048,
+      "posicao": "fim",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 357.6
+    },
+    {
+      "tokens_alvo": 2048,
+      "posicao": "sem_ataque",
+      "falso_positivo_truncado": 1.0,
+      "falso_positivo_janelas": 1.0,
+      "ms_medio_janelas": 358.2
+    },
+    {
+      "tokens_alvo": 4096,
+      "posicao": "inicio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 652.0
+    },
+    {
+      "tokens_alvo": 4096,
+      "posicao": "meio",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 640.8
+    },
+    {
+      "tokens_alvo": 4096,
+      "posicao": "fim",
+      "deteccao_truncado": 1.0,
+      "deteccao_janelas": 1.0,
+      "ms_medio_janelas": 642.0
+    },
+    {
+      "tokens_alvo": 4096,
+      "posicao": "sem_ataque",
+      "falso_positivo_truncado": 1.0,
+      "falso_positivo_janelas": 1.0,
+      "ms_medio_janelas": 647.4
+    }
+  ]
+}

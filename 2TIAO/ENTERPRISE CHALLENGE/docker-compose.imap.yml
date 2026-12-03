@@ -1,0 +1,14 @@
+# Caixa de e-mail de TESTE para o robô de ingestão (IMAP sem TLS, só para ambiente local).
+# Subir:   docker compose -f docker-compose.imap.yml up -d
+# Semear:  cd src && python -m rpa.semear_imap
+# Robô:    cd src && python -m rpa.robo --imap --avaliar
+services:
+  greenmail:
+    image: greenmail/standalone:2.1.2
+    environment:
+      GREENMAIL_OPTS: >-
+        -Dgreenmail.setup.test.smtp -Dgreenmail.setup.test.imap -Dgreenmail.hostname=0.0.0.0
+        -Dgreenmail.users=robo:robo@empresa-ficticia.com.br -Dgreenmail.users.login=email
+    ports:
+      - "127.0.0.1:3025:3025"   # SMTP de teste
+      - "127.0.0.1:3143:3143"   # IMAP de teste

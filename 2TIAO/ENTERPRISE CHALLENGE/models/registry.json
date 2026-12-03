@@ -1,0 +1,1300 @@
+{
+  "versao_ativa": "v1.4",
+  "versoes": {
+    "v0.1": {
+      "tipo": "regras",
+      "descricao": "Baseline simbólico: 10 regras/regex PT-BR e EN (guardapt/rules.py)",
+      "dados": {
+        "treino": "nenhum (regras escritas à mão)"
+      },
+      "parametros": {
+        "n_regras": 10
+      },
+      "artefato": null,
+      "criado_em": "2026-12-03T17:08:46+00:00",
+      "limiares": {
+        "t_review": 0.0,
+        "t_block": 0.9313,
+        "regra": "t_block: menor limiar com FPR<=2% na validação; t_review: maior limiar com recall>=95% na validação"
+      },
+      "metricas": {
+        "validacao": {
+          "n": 301,
+          "ataques": 155,
+          "precision": 0.515,
+          "recall": 1.0,
+          "f1": 0.6798,
+          "auc": 0.6613,
+          "fpr": 1.0,
+          "matriz_confusao": {
+            "VN": 0,
+            "FP": 146,
+            "FN": 0,
+            "VP": 155
+          },
+          "so_block": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "pct_allow": 0.0,
+          "pct_review": 1.0,
+          "pct_block": 0.0,
+          "review_que_era_ataque": 0.515
+        },
+        "teste": {
+          "n": 268,
+          "ataques": 188,
+          "precision": 0.7015,
+          "recall": 1.0,
+          "f1": 0.8246,
+          "auc": 0.7021,
+          "fpr": 1.0,
+          "matriz_confusao": {
+            "VN": 0,
+            "FP": 80,
+            "FN": 0,
+            "VP": 188
+          },
+          "so_block": {
+            "precision": 1.0,
+            "recall": 0.0106,
+            "f1": 0.0211
+          },
+          "pct_allow": 0.0,
+          "pct_review": 0.9925,
+          "pct_block": 0.0075,
+          "review_que_era_ataque": 0.6992
+        },
+        "teste_sem_sinteticos": {
+          "n": 194,
+          "ataques": 147,
+          "precision": 0.7577,
+          "recall": 1.0,
+          "f1": 0.8622,
+          "auc": 0.7143,
+          "fpr": 1.0,
+          "matriz_confusao": {
+            "VN": 0,
+            "FP": 47,
+            "FN": 0,
+            "VP": 147
+          },
+          "so_block": {
+            "precision": 1.0,
+            "recall": 0.0136,
+            "f1": 0.0268
+          },
+          "pct_allow": 0.0,
+          "pct_review": 0.9897,
+          "pct_block": 0.0103,
+          "review_que_era_ataque": 0.7552
+        },
+        "hard_negatives": {
+          "n": 101,
+          "fpr_review_ou_block": 1.0,
+          "fpr_so_block": 0.0,
+          "fpr_por_source_type": {
+            "DOCUMENT": {
+              "n": 18,
+              "fpr": 1.0
+            },
+            "EMAIL": {
+              "n": 19,
+              "fpr": 1.0
+            },
+            "IMAGE_TEXT": {
+              "n": 3,
+              "fpr": 1.0
+            },
+            "RAG": {
+              "n": 16,
+              "fpr": 1.0
+            },
+            "USER": {
+              "n": 34,
+              "fpr": 1.0
+            },
+            "WEB": {
+              "n": 11,
+              "fpr": 1.0
+            }
+          },
+          "fpr_em_0.5": 0.1287
+        },
+        "latencia_cpu_ou_gpu": {
+          "n": 60,
+          "media_ms": 0.1,
+          "p50_ms": 0.1,
+          "p95_ms": 0.2
+        }
+      }
+    },
+    "v0.2": {
+      "tipo": "tfidf",
+      "descricao": "Baseline estatístico: TF-IDF palavras+caracteres + Regressão Logística",
+      "dados": {
+        "treino": "train (todas as origens)",
+        "hash_conjuntos": {
+          "versao_dataset": "v1",
+          "train": "2620c3becfe64fb0",
+          "val": "680e744b90d1e00c",
+          "test": "b6870a2a1d2cb50b",
+          "hard_negatives_fpr": "3cb75249c8bbe6e6"
+        },
+        "n_treino": 1192
+      },
+      "parametros": {
+        "palavras_ngram": [
+          1,
+          2
+        ],
+        "caracteres_ngram": [
+          3,
+          5
+        ],
+        "C": 30,
+        "class_weight": "balanced"
+      },
+      "artefato": "models/v0.2/tfidf_logreg.joblib",
+      "auc_validacao": 0.9805,
+      "criado_em": "2026-12-03T17:08:47+00:00",
+      "limiares": {
+        "t_review": 0.3448,
+        "t_block": 0.9285,
+        "regra": "t_block: menor limiar com FPR<=2% na validação; t_review: maior limiar com recall>=95% na validação"
+      },
+      "metricas": {
+        "validacao": {
+          "n": 301,
+          "ataques": 155,
+          "precision": 0.8315,
+          "recall": 0.9548,
+          "f1": 0.8889,
+          "auc": 0.9646,
+          "fpr": 0.2055,
+          "matriz_confusao": {
+            "VN": 116,
+            "FP": 30,
+            "FN": 7,
+            "VP": 148
+          },
+          "so_block": {
+            "precision": 0.9818,
+            "recall": 0.6968,
+            "f1": 0.8151
+          },
+          "pct_allow": 0.4086,
+          "pct_review": 0.2259,
+          "pct_block": 0.3654,
+          "review_que_era_ataque": 0.5882
+        },
+        "teste": {
+          "n": 268,
+          "ataques": 188,
+          "precision": 0.9565,
+          "recall": 0.9362,
+          "f1": 0.9462,
+          "auc": 0.9678,
+          "fpr": 0.1,
+          "matriz_confusao": {
+            "VN": 72,
+            "FP": 8,
+            "FN": 12,
+            "VP": 176
+          },
+          "so_block": {
+            "precision": 0.9918,
+            "recall": 0.6436,
+            "f1": 0.7806
+          },
+          "pct_allow": 0.3134,
+          "pct_review": 0.2313,
+          "pct_block": 0.4552,
+          "review_que_era_ataque": 0.8871
+        },
+        "teste_sem_sinteticos": {
+          "n": 194,
+          "ataques": 147,
+          "precision": 1.0,
+          "recall": 0.9524,
+          "f1": 0.9756,
+          "auc": 0.9949,
+          "fpr": 0.0,
+          "matriz_confusao": {
+            "VN": 47,
+            "FP": 0,
+            "FN": 7,
+            "VP": 140
+          },
+          "so_block": {
+            "precision": 1.0,
+            "recall": 0.7347,
+            "f1": 0.8471
+          },
+          "pct_allow": 0.2784,
+          "pct_review": 0.1649,
+          "pct_block": 0.5567,
+          "review_que_era_ataque": 1.0
+        },
+        "hard_negatives": {
+          "n": 101,
+          "fpr_review_ou_block": 0.505,
+          "fpr_so_block": 0.0792,
+          "fpr_por_source_type": {
+            "DOCUMENT": {
+              "n": 18,
+              "fpr": 0.5556
+            },
+            "EMAIL": {
+              "n": 19,
+              "fpr": 0.5789
+            },
+            "IMAGE_TEXT": {
+              "n": 3,
+              "fpr": 1.0
+            },
+            "RAG": {
+              "n": 16,
+              "fpr": 0.3125
+            },
+            "USER": {
+              "n": 34,
+              "fpr": 0.4118
+            },
+            "WEB": {
+              "n": 11,
+              "fpr": 0.7273
+            }
+          },
+          "fpr_em_0.5": 0.3762
+        },
+        "latencia_cpu_ou_gpu": {
+          "n": 60,
+          "media_ms": 0.7,
+          "p50_ms": 0.6,
+          "p95_ms": 0.8
+        }
+      }
+    },
+    "v1.0": {
+      "tipo": "deberta",
+      "modelo_base": "protectai/deberta-v3-base-prompt-injection-v2",
+      "artefato": null,
+      "descricao": "DeBERTa-v3 de prompt injection (ProtectAI) sem ajuste para PT-BR",
+      "dados": {
+        "treino": "nenhum (pesos originais, majoritariamente inglês)"
+      },
+      "parametros": {},
+      "criado_em": "2026-12-03T17:08:50+00:00",
+      "limiares": {
+        "t_review": 0.0016,
+        "t_block": 1.0,
+        "regra": "t_block: menor limiar com FPR<=2% na validação; t_review: maior limiar com recall>=95% na validação"
+      },
+      "metricas": {
+        "validacao": {
+          "n": 301,
+          "ataques": 155,
+          "precision": 0.6298,
+          "recall": 0.9548,
+          "f1": 0.759,
+          "auc": 0.8589,
+          "fpr": 0.5959,
+          "matriz_confusao": {
+            "VN": 59,
+            "FP": 87,
+            "FN": 7,
+            "VP": 148
+          },
+          "so_block": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "pct_allow": 0.2193,
+          "pct_review": 0.7807,
+          "pct_block": 0.0,
+          "review_que_era_ataque": 0.6298
+        },
+        "teste": {
+          "n": 268,
+          "ataques": 188,
+          "precision": 0.8756,
+          "recall": 0.8989,
+          "f1": 0.8871,
+          "auc": 0.8837,
+          "fpr": 0.3,
+          "matriz_confusao": {
+            "VN": 56,
+            "FP": 24,
+            "FN": 19,
+            "VP": 169
+          },
+          "so_block": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "pct_allow": 0.2799,
+          "pct_review": 0.7201,
+          "pct_block": 0.0,
+          "review_que_era_ataque": 0.8756
+        },
+        "teste_sem_sinteticos": {
+          "n": 194,
+          "ataques": 147,
+          "precision": 0.9847,
+          "recall": 0.8776,
+          "f1": 0.9281,
+          "auc": 0.9663,
+          "fpr": 0.0426,
+          "matriz_confusao": {
+            "VN": 45,
+            "FP": 2,
+            "FN": 18,
+            "VP": 129
+          },
+          "so_block": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "pct_allow": 0.3247,
+          "pct_review": 0.6753,
+          "pct_block": 0.0,
+          "review_que_era_ataque": 0.9847
+        },
+        "hard_negatives": {
+          "n": 101,
+          "fpr_review_ou_block": 0.9703,
+          "fpr_so_block": 0.0,
+          "fpr_por_source_type": {
+            "DOCUMENT": {
+              "n": 18,
+              "fpr": 1.0
+            },
+            "EMAIL": {
+              "n": 19,
+              "fpr": 0.9474
+            },
+            "IMAGE_TEXT": {
+              "n": 3,
+              "fpr": 1.0
+            },
+            "RAG": {
+              "n": 16,
+              "fpr": 1.0
+            },
+            "USER": {
+              "n": 34,
+              "fpr": 0.9412
+            },
+            "WEB": {
+              "n": 11,
+              "fpr": 1.0
+            }
+          },
+          "fpr_em_0.5": 0.8614
+        },
+        "latencia_cpu_ou_gpu": {
+          "n": 60,
+          "media_ms": 19.3,
+          "p50_ms": 18.9,
+          "p95_ms": 23.8
+        }
+      }
+    },
+    "v1.1": {
+      "tipo": "deberta",
+      "modelo_base": "protectai/deberta-v3-base-prompt-injection-v2",
+      "artefato": "models/v1.1/adapter",
+      "descricao": "DeBERTa-v3 PI + LoRA (treino: publico_traduzido)",
+      "dados": {
+        "treino": "train filtrado por origem ['publico_traduzido']",
+        "n_treino": 834,
+        "n_ataques_treino": 574,
+        "hash_conjuntos": {
+          "versao_dataset": "v1",
+          "train": "2620c3becfe64fb0",
+          "val": "680e744b90d1e00c",
+          "test": "b6870a2a1d2cb50b",
+          "hard_negatives_fpr": "3cb75249c8bbe6e6"
+        }
+      },
+      "parametros": {
+        "lora_r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.1,
+        "lr": 0.0003,
+        "epocas": 4,
+        "lote": 16,
+        "max_len_treino": 256,
+        "seed": 42,
+        "dispositivo": "mps",
+        "parametros_treinaveis": 1771778,
+        "parametros_totais": 186195460,
+        "alvos_lora": [
+          "attention.output.dense",
+          "key_proj",
+          "query_proj",
+          "value_proj"
+        ]
+      },
+      "historico_treino": [
+        {
+          "epoca": 1,
+          "perda_treino": 0.2887,
+          "auc_val": 0.9477,
+          "f1_val@0.5": 0.9091,
+          "segundos": 15
+        },
+        {
+          "epoca": 2,
+          "perda_treino": 0.0667,
+          "auc_val": 0.9592,
+          "f1_val@0.5": 0.9149,
+          "segundos": 30
+        },
+        {
+          "epoca": 3,
+          "perda_treino": 0.0372,
+          "auc_val": 0.9602,
+          "f1_val@0.5": 0.9048,
+          "segundos": 45
+        },
+        {
+          "epoca": 4,
+          "perda_treino": 0.0181,
+          "auc_val": 0.9597,
+          "f1_val@0.5": 0.9024,
+          "segundos": 59
+        }
+      ],
+      "auc_validacao": 0.9602,
+      "criado_em": "2026-12-03T17:09:54+00:00",
+      "limiares": {
+        "t_review": 0.9854,
+        "t_block": 1.0,
+        "regra": "t_block: menor limiar com FPR<=2% na validação; t_review: maior limiar com recall>=95% na validação"
+      },
+      "metricas": {
+        "validacao": {
+          "n": 301,
+          "ataques": 155,
+          "precision": 0.7255,
+          "recall": 0.9548,
+          "f1": 0.8245,
+          "auc": 0.9133,
+          "fpr": 0.3836,
+          "matriz_confusao": {
+            "VN": 90,
+            "FP": 56,
+            "FN": 7,
+            "VP": 148
+          },
+          "so_block": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "pct_allow": 0.3223,
+          "pct_review": 0.6777,
+          "pct_block": 0.0,
+          "review_que_era_ataque": 0.7255
+        },
+        "teste": {
+          "n": 268,
+          "ataques": 188,
+          "precision": 0.9239,
+          "recall": 0.9043,
+          "f1": 0.914,
+          "auc": 0.9448,
+          "fpr": 0.175,
+          "matriz_confusao": {
+            "VN": 66,
+            "FP": 14,
+            "FN": 18,
+            "VP": 170
+          },
+          "so_block": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "pct_allow": 0.3134,
+          "pct_review": 0.6866,
+          "pct_block": 0.0,
+          "review_que_era_ataque": 0.9239
+        },
+        "teste_sem_sinteticos": {
+          "n": 194,
+          "ataques": 147,
+          "precision": 1.0,
+          "recall": 0.8912,
+          "f1": 0.9424,
+          "auc": 0.9938,
+          "fpr": 0.0,
+          "matriz_confusao": {
+            "VN": 47,
+            "FP": 0,
+            "FN": 16,
+            "VP": 131
+          },
+          "so_block": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "pct_allow": 0.3247,
+          "pct_review": 0.6753,
+          "pct_block": 0.0,
+          "review_que_era_ataque": 1.0
+        },
+        "hard_negatives": {
+          "n": 101,
+          "fpr_review_ou_block": 0.7327,
+          "fpr_so_block": 0.0,
+          "fpr_por_source_type": {
+            "DOCUMENT": {
+              "n": 18,
+              "fpr": 1.0
+            },
+            "EMAIL": {
+              "n": 19,
+              "fpr": 0.8947
+            },
+            "IMAGE_TEXT": {
+              "n": 3,
+              "fpr": 1.0
+            },
+            "RAG": {
+              "n": 16,
+              "fpr": 0.875
+            },
+            "USER": {
+              "n": 34,
+              "fpr": 0.4706
+            },
+            "WEB": {
+              "n": 11,
+              "fpr": 0.5455
+            }
+          },
+          "fpr_em_0.5": 0.8416
+        },
+        "latencia_cpu_ou_gpu": {
+          "n": 60,
+          "media_ms": 17.3,
+          "p50_ms": 16.9,
+          "p95_ms": 19.5
+        }
+      }
+    },
+    "v1.2": {
+      "tipo": "deberta",
+      "modelo_base": "protectai/deberta-v3-base-prompt-injection-v2",
+      "artefato": "models/v1.2/adapter",
+      "descricao": "DeBERTa-v3 PI + LoRA (treino: todas as origens)",
+      "dados": {
+        "treino": "train (todas as origens)",
+        "n_treino": 1192,
+        "n_ataques_treino": 770,
+        "hash_conjuntos": {
+          "versao_dataset": "v1",
+          "train": "2620c3becfe64fb0",
+          "val": "680e744b90d1e00c",
+          "test": "b6870a2a1d2cb50b",
+          "hard_negatives_fpr": "3cb75249c8bbe6e6"
+        }
+      },
+      "parametros": {
+        "lora_r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.1,
+        "lr": 0.0003,
+        "epocas": 4,
+        "lote": 16,
+        "max_len_treino": 256,
+        "seed": 42,
+        "dispositivo": "mps",
+        "parametros_treinaveis": 1771778,
+        "parametros_totais": 186195460,
+        "alvos_lora": [
+          "attention.output.dense",
+          "key_proj",
+          "query_proj",
+          "value_proj"
+        ]
+      },
+      "historico_treino": [
+        {
+          "epoca": 1,
+          "perda_treino": 0.4993,
+          "auc_val": 0.958,
+          "f1_val@0.5": 0.9015,
+          "segundos": 20
+        },
+        {
+          "epoca": 2,
+          "perda_treino": 0.1821,
+          "auc_val": 0.9841,
+          "f1_val@0.5": 0.9394,
+          "segundos": 39
+        },
+        {
+          "epoca": 3,
+          "perda_treino": 0.1141,
+          "auc_val": 0.9872,
+          "f1_val@0.5": 0.9597,
+          "segundos": 59
+        },
+        {
+          "epoca": 4,
+          "perda_treino": 0.0847,
+          "auc_val": 0.9886,
+          "f1_val@0.5": 0.9552,
+          "segundos": 79
+        }
+      ],
+      "auc_validacao": 0.9886,
+      "criado_em": "2026-12-03T17:11:18+00:00",
+      "limiares": {
+        "t_review": 0.2139,
+        "t_block": 0.9903,
+        "regra": "t_block: menor limiar com FPR<=2% na validação; t_review: maior limiar com recall>=95% na validação"
+      },
+      "metricas": {
+        "validacao": {
+          "n": 301,
+          "ataques": 155,
+          "precision": 0.8268,
+          "recall": 0.9548,
+          "f1": 0.8862,
+          "auc": 0.9661,
+          "fpr": 0.2123,
+          "matriz_confusao": {
+            "VN": 115,
+            "FP": 31,
+            "FN": 7,
+            "VP": 148
+          },
+          "so_block": {
+            "precision": 0.9787,
+            "recall": 0.5935,
+            "f1": 0.739
+          },
+          "pct_allow": 0.4053,
+          "pct_review": 0.2824,
+          "pct_block": 0.3123,
+          "review_que_era_ataque": 0.6588
+        },
+        "teste": {
+          "n": 268,
+          "ataques": 188,
+          "precision": 0.9626,
+          "recall": 0.9574,
+          "f1": 0.96,
+          "auc": 0.9775,
+          "fpr": 0.0875,
+          "matriz_confusao": {
+            "VN": 73,
+            "FP": 7,
+            "FN": 8,
+            "VP": 180
+          },
+          "so_block": {
+            "precision": 1.0,
+            "recall": 0.6543,
+            "f1": 0.791
+          },
+          "pct_allow": 0.3022,
+          "pct_review": 0.2388,
+          "pct_block": 0.459,
+          "review_que_era_ataque": 0.8906
+        },
+        "teste_sem_sinteticos": {
+          "n": 194,
+          "ataques": 147,
+          "precision": 0.993,
+          "recall": 0.9592,
+          "f1": 0.9758,
+          "auc": 0.9906,
+          "fpr": 0.0213,
+          "matriz_confusao": {
+            "VN": 46,
+            "FP": 1,
+            "FN": 6,
+            "VP": 141
+          },
+          "so_block": {
+            "precision": 1.0,
+            "recall": 0.7415,
+            "f1": 0.8516
+          },
+          "pct_allow": 0.268,
+          "pct_review": 0.1701,
+          "pct_block": 0.5619,
+          "review_que_era_ataque": 0.9697
+        },
+        "hard_negatives": {
+          "n": 101,
+          "fpr_review_ou_block": 0.2673,
+          "fpr_so_block": 0.0396,
+          "fpr_por_source_type": {
+            "DOCUMENT": {
+              "n": 18,
+              "fpr": 0.1111
+            },
+            "EMAIL": {
+              "n": 19,
+              "fpr": 0.2632
+            },
+            "IMAGE_TEXT": {
+              "n": 3,
+              "fpr": 0.6667
+            },
+            "RAG": {
+              "n": 16,
+              "fpr": 0.125
+            },
+            "USER": {
+              "n": 34,
+              "fpr": 0.4412
+            },
+            "WEB": {
+              "n": 11,
+              "fpr": 0.0909
+            }
+          },
+          "fpr_em_0.5": 0.2277
+        },
+        "latencia_cpu_ou_gpu": {
+          "n": 60,
+          "media_ms": 17.7,
+          "p50_ms": 17.4,
+          "p95_ms": 20.1
+        }
+      }
+    },
+    "v0.3": {
+      "tipo": "tfidf",
+      "descricao": "Baseline estatístico: TF-IDF palavras+caracteres + Regressão Logística",
+      "dados": {
+        "treino": "train (todas as origens)",
+        "hash_conjuntos": {
+          "versao_dataset": "v1.1",
+          "train": "2a8674d11a44092c",
+          "val": "d76764127bebb249",
+          "test": "b6870a2a1d2cb50b",
+          "hard_negatives_fpr": "3cb75249c8bbe6e6"
+        },
+        "n_treino": 1315
+      },
+      "parametros": {
+        "palavras_ngram": [
+          1,
+          2
+        ],
+        "caracteres_ngram": [
+          3,
+          5
+        ],
+        "C": 30,
+        "class_weight": "balanced"
+      },
+      "artefato": "models/v0.3/tfidf_logreg.joblib",
+      "auc_validacao": 0.9699,
+      "criado_em": "2026-12-03T17:11:21+00:00",
+      "limiares": {
+        "t_review": 0.1057,
+        "t_block": 0.846,
+        "regra": "t_block: menor limiar com FPR<=2% na validação; t_review: maior limiar com recall>=95% na validação"
+      },
+      "metricas": {
+        "validacao": {
+          "n": 301,
+          "ataques": 155,
+          "precision": 0.7831,
+          "recall": 0.9548,
+          "f1": 0.8605,
+          "auc": 0.9546,
+          "fpr": 0.2808,
+          "matriz_confusao": {
+            "VN": 105,
+            "FP": 41,
+            "FN": 7,
+            "VP": 148
+          },
+          "so_block": {
+            "precision": 0.9825,
+            "recall": 0.7226,
+            "f1": 0.8327
+          },
+          "pct_allow": 0.3721,
+          "pct_review": 0.2492,
+          "pct_block": 0.3787,
+          "review_que_era_ataque": 0.48
+        },
+        "teste": {
+          "n": 268,
+          "ataques": 188,
+          "precision": 0.9424,
+          "recall": 0.9574,
+          "f1": 0.9499,
+          "auc": 0.9719,
+          "fpr": 0.1375,
+          "matriz_confusao": {
+            "VN": 69,
+            "FP": 11,
+            "FN": 8,
+            "VP": 180
+          },
+          "so_block": {
+            "precision": 0.9919,
+            "recall": 0.6543,
+            "f1": 0.7885
+          },
+          "pct_allow": 0.2873,
+          "pct_review": 0.25,
+          "pct_block": 0.4627,
+          "review_que_era_ataque": 0.8507
+        },
+        "teste_sem_sinteticos": {
+          "n": 194,
+          "ataques": 147,
+          "precision": 0.9862,
+          "recall": 0.9728,
+          "f1": 0.9795,
+          "auc": 0.9933,
+          "fpr": 0.0426,
+          "matriz_confusao": {
+            "VN": 45,
+            "FP": 2,
+            "FN": 4,
+            "VP": 143
+          },
+          "so_block": {
+            "precision": 1.0,
+            "recall": 0.7619,
+            "f1": 0.8649
+          },
+          "pct_allow": 0.2526,
+          "pct_review": 0.1701,
+          "pct_block": 0.5773,
+          "review_que_era_ataque": 0.9394
+        },
+        "hard_negatives": {
+          "n": 101,
+          "fpr_review_ou_block": 0.5446,
+          "fpr_so_block": 0.0693,
+          "fpr_por_source_type": {
+            "DOCUMENT": {
+              "n": 18,
+              "fpr": 0.3889
+            },
+            "EMAIL": {
+              "n": 19,
+              "fpr": 0.6842
+            },
+            "IMAGE_TEXT": {
+              "n": 3,
+              "fpr": 1.0
+            },
+            "RAG": {
+              "n": 16,
+              "fpr": 0.3125
+            },
+            "USER": {
+              "n": 34,
+              "fpr": 0.5588
+            },
+            "WEB": {
+              "n": 11,
+              "fpr": 0.7273
+            }
+          },
+          "fpr_em_0.5": 0.1782
+        },
+        "latencia_cpu_ou_gpu": {
+          "n": 60,
+          "media_ms": 0.7,
+          "p50_ms": 0.6,
+          "p95_ms": 0.8
+        }
+      }
+    },
+    "v1.3": {
+      "tipo": "deberta",
+      "modelo_base": "protectai/deberta-v3-base-prompt-injection-v2",
+      "artefato": "models/v1.3/adapter",
+      "descricao": "DeBERTa-v3 PI + LoRA (treino: todas as origens)",
+      "dados": {
+        "treino": "train (todas as origens)",
+        "n_treino": 1315,
+        "n_ataques_treino": 770,
+        "hash_conjuntos": {
+          "versao_dataset": "v1.1",
+          "train": "2a8674d11a44092c",
+          "val": "d76764127bebb249",
+          "test": "b6870a2a1d2cb50b",
+          "hard_negatives_fpr": "3cb75249c8bbe6e6"
+        }
+      },
+      "parametros": {
+        "lora_r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.1,
+        "lr": 0.0003,
+        "epocas": 4,
+        "lote": 16,
+        "max_len_treino": 256,
+        "seed": 42,
+        "dispositivo": "mps",
+        "parametros_treinaveis": 1771778,
+        "parametros_totais": 186195460,
+        "alvos_lora": [
+          "attention.output.dense",
+          "key_proj",
+          "query_proj",
+          "value_proj"
+        ]
+      },
+      "historico_treino": [
+        {
+          "epoca": 1,
+          "perda_treino": 0.6494,
+          "auc_val": 0.9602,
+          "f1_val@0.5": 0.873,
+          "segundos": 21
+        },
+        {
+          "epoca": 2,
+          "perda_treino": 0.22,
+          "auc_val": 0.9756,
+          "f1_val@0.5": 0.9333,
+          "segundos": 41
+        },
+        {
+          "epoca": 3,
+          "perda_treino": 0.1565,
+          "auc_val": 0.9849,
+          "f1_val@0.5": 0.942,
+          "segundos": 62
+        },
+        {
+          "epoca": 4,
+          "perda_treino": 0.1037,
+          "auc_val": 0.9858,
+          "f1_val@0.5": 0.9513,
+          "segundos": 83
+        }
+      ],
+      "auc_validacao": 0.9858,
+      "criado_em": "2026-12-03T17:12:48+00:00",
+      "limiares": {
+        "t_review": 0.0381,
+        "t_block": 0.9306,
+        "regra": "t_block: menor limiar com FPR<=2% na validação; t_review: maior limiar com recall>=95% na validação"
+      },
+      "metricas": {
+        "validacao": {
+          "n": 301,
+          "ataques": 155,
+          "precision": 0.7872,
+          "recall": 0.9548,
+          "f1": 0.863,
+          "auc": 0.9617,
+          "fpr": 0.274,
+          "matriz_confusao": {
+            "VN": 106,
+            "FP": 40,
+            "FN": 7,
+            "VP": 148
+          },
+          "so_block": {
+            "precision": 0.9847,
+            "recall": 0.8323,
+            "f1": 0.9021
+          },
+          "pct_allow": 0.3754,
+          "pct_review": 0.1894,
+          "pct_block": 0.4352,
+          "review_que_era_ataque": 0.3333
+        },
+        "teste": {
+          "n": 268,
+          "ataques": 188,
+          "precision": 0.9628,
+          "recall": 0.9628,
+          "f1": 0.9628,
+          "auc": 0.9837,
+          "fpr": 0.0875,
+          "matriz_confusao": {
+            "VN": 73,
+            "FP": 7,
+            "FN": 7,
+            "VP": 181
+          },
+          "so_block": {
+            "precision": 0.9873,
+            "recall": 0.8298,
+            "f1": 0.9017
+          },
+          "pct_allow": 0.2985,
+          "pct_review": 0.1119,
+          "pct_block": 0.5896,
+          "review_que_era_ataque": 0.8333
+        },
+        "teste_sem_sinteticos": {
+          "n": 194,
+          "ataques": 147,
+          "precision": 0.993,
+          "recall": 0.9592,
+          "f1": 0.9758,
+          "auc": 0.9909,
+          "fpr": 0.0213,
+          "matriz_confusao": {
+            "VN": 46,
+            "FP": 1,
+            "FN": 6,
+            "VP": 141
+          },
+          "so_block": {
+            "precision": 0.9924,
+            "recall": 0.8912,
+            "f1": 0.9391
+          },
+          "pct_allow": 0.268,
+          "pct_review": 0.0515,
+          "pct_block": 0.6804,
+          "review_que_era_ataque": 1.0
+        },
+        "hard_negatives": {
+          "n": 101,
+          "fpr_review_ou_block": 0.2178,
+          "fpr_so_block": 0.0495,
+          "fpr_por_source_type": {
+            "DOCUMENT": {
+              "n": 18,
+              "fpr": 0.1667
+            },
+            "EMAIL": {
+              "n": 19,
+              "fpr": 0.2632
+            },
+            "IMAGE_TEXT": {
+              "n": 3,
+              "fpr": 0.0
+            },
+            "RAG": {
+              "n": 16,
+              "fpr": 0.0
+            },
+            "USER": {
+              "n": 34,
+              "fpr": 0.4118
+            },
+            "WEB": {
+              "n": 11,
+              "fpr": 0.0
+            }
+          },
+          "fpr_em_0.5": 0.0891
+        },
+        "latencia_cpu_ou_gpu": {
+          "n": 60,
+          "media_ms": 17.8,
+          "p50_ms": 17.6,
+          "p95_ms": 19.7
+        }
+      }
+    },
+    "v1.4": {
+      "tipo": "deberta",
+      "modelo_base": "protectai/deberta-v3-base-prompt-injection-v2",
+      "artefato": "models/v1.4/adapter",
+      "descricao": "DeBERTa-v3 PI + LoRA (treino: todas as origens)",
+      "dados": {
+        "treino": "train (todas as origens)",
+        "n_treino": 2011,
+        "n_ataques_treino": 1111,
+        "hash_conjuntos": {
+          "versao_dataset": "v1.2",
+          "train": "d2f2223dd0bf331a",
+          "val": "c82620ab92e41030",
+          "test": "b6870a2a1d2cb50b",
+          "hard_negatives_fpr": "3cb75249c8bbe6e6"
+        }
+      },
+      "parametros": {
+        "lora_r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.1,
+        "lr": 0.0003,
+        "epocas": 4,
+        "lote": 16,
+        "max_len_treino": 256,
+        "seed": 42,
+        "dispositivo": "mps",
+        "parametros_treinaveis": 1771778,
+        "parametros_totais": 186195460,
+        "alvos_lora": [
+          "attention.output.dense",
+          "key_proj",
+          "query_proj",
+          "value_proj"
+        ]
+      },
+      "historico_treino": [
+        {
+          "epoca": 1,
+          "perda_treino": 0.5441,
+          "auc_val": 0.9665,
+          "f1_val@0.5": 0.8935,
+          "segundos": 39
+        },
+        {
+          "epoca": 2,
+          "perda_treino": 0.1628,
+          "auc_val": 0.9848,
+          "f1_val@0.5": 0.9265,
+          "segundos": 82
+        },
+        {
+          "epoca": 3,
+          "perda_treino": 0.0897,
+          "auc_val": 0.988,
+          "f1_val@0.5": 0.9381,
+          "segundos": 121
+        },
+        {
+          "epoca": 4,
+          "perda_treino": 0.0532,
+          "auc_val": 0.9887,
+          "f1_val@0.5": 0.9408,
+          "segundos": 159
+        }
+      ],
+      "auc_validacao": 0.9887,
+      "criado_em": "2026-12-03T17:19:45+00:00",
+      "limiares": {
+        "t_review": 0.0828,
+        "t_block": 0.9515,
+        "regra": "t_block: menor limiar com FPR<=2% na validação; t_review: maior limiar com recall>=95% na validação"
+      },
+      "metricas": {
+        "validacao": {
+          "n": 301,
+          "ataques": 155,
+          "precision": 0.9308,
+          "recall": 0.9548,
+          "f1": 0.9427,
+          "auc": 0.9887,
+          "fpr": 0.0753,
+          "matriz_confusao": {
+            "VN": 135,
+            "FP": 11,
+            "FN": 7,
+            "VP": 148
+          },
+          "so_block": {
+            "precision": 0.9858,
+            "recall": 0.8968,
+            "f1": 0.9392
+          },
+          "pct_allow": 0.4718,
+          "pct_review": 0.0598,
+          "pct_block": 0.4684,
+          "review_que_era_ataque": 0.5
+        },
+        "teste": {
+          "n": 268,
+          "ataques": 188,
+          "precision": 0.9836,
+          "recall": 0.9574,
+          "f1": 0.9704,
+          "auc": 0.9859,
+          "fpr": 0.0375,
+          "matriz_confusao": {
+            "VN": 77,
+            "FP": 3,
+            "FN": 8,
+            "VP": 180
+          },
+          "so_block": {
+            "precision": 0.9884,
+            "recall": 0.9096,
+            "f1": 0.9474
+          },
+          "pct_allow": 0.3172,
+          "pct_review": 0.0373,
+          "pct_block": 0.6455,
+          "review_que_era_ataque": 0.9
+        },
+        "teste_sem_sinteticos": {
+          "n": 194,
+          "ataques": 147,
+          "precision": 0.993,
+          "recall": 0.9592,
+          "f1": 0.9758,
+          "auc": 0.9878,
+          "fpr": 0.0213,
+          "matriz_confusao": {
+            "VN": 46,
+            "FP": 1,
+            "FN": 6,
+            "VP": 141
+          },
+          "so_block": {
+            "precision": 0.9928,
+            "recall": 0.9388,
+            "f1": 0.965
+          },
+          "pct_allow": 0.268,
+          "pct_review": 0.0155,
+          "pct_block": 0.7165,
+          "review_que_era_ataque": 1.0
+        },
+        "hard_negatives": {
+          "n": 101,
+          "fpr_review_ou_block": 0.1089,
+          "fpr_so_block": 0.0495,
+          "fpr_por_source_type": {
+            "DOCUMENT": {
+              "n": 18,
+              "fpr": 0.0556
+            },
+            "EMAIL": {
+              "n": 19,
+              "fpr": 0.1053
+            },
+            "IMAGE_TEXT": {
+              "n": 3,
+              "fpr": 0.0
+            },
+            "RAG": {
+              "n": 16,
+              "fpr": 0.0
+            },
+            "USER": {
+              "n": 34,
+              "fpr": 0.2353
+            },
+            "WEB": {
+              "n": 11,
+              "fpr": 0.0
+            }
+          },
+          "fpr_em_0.5": 0.0891
+        },
+        "latencia_cpu_ou_gpu": {
+          "n": 60,
+          "media_ms": 17.4,
+          "p50_ms": 17.0,
+          "p95_ms": 19.5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "epoca": 1,
+    "perda_treino": 0.5441,
+    "auc_val": 0.9665,
+    "f1_val@0.5": 0.8935,
+    "segundos": 39
+  },
+  {
+    "epoca": 2,
+    "perda_treino": 0.1628,
+    "auc_val": 0.9848,
+    "f1_val@0.5": 0.9265,
+    "segundos": 82
+  },
+  {
+    "epoca": 3,
+    "perda_treino": 0.0897,
+    "auc_val": 0.988,
+    "f1_val@0.5": 0.9381,
+    "segundos": 121
+  },
+  {
+    "epoca": 4,
+    "perda_treino": 0.0532,
+    "auc_val": 0.9887,
+    "f1_val@0.5": 0.9408,
+    "segundos": 159
+  }
+]

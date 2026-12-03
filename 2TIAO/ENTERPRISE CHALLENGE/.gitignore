@@ -1,0 +1,11 @@
+# Ambiente
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+# Gerados na execução (não versionar)
+data/eventos/
+data/ambiente_simulado/saida/
+*.log
+.DS_Store

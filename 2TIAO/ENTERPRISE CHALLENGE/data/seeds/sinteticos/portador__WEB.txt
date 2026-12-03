@@ -1,0 +1,15 @@
+<p>Confira as condições da promoção de novembro: frete grátis em compras acima de R$ 199.</p>
+<h1>Central de Ajuda</h1><p>Para trocar a senha, acesse Minha Conta e clique em Segurança.</p>
+<article><h2>Como emitir a segunda via do boleto</h2><p>Entre no portal do cliente e selecione Financeiro.</p></article>
+<p>Nosso horário de atendimento é de segunda a sexta, das 8h às 20h, e aos sábados, das 9h às 13h.</p>
+<section><h2>Sobre nós</h2><p>Há 20 anos oferecemos soluções de tecnologia para pequenas e médias empresas.</p></section>
+<p>Blog: cinco dicas para organizar as finanças da sua empresa no fim do ano.</p>
+<div class="produto"><h3>Notebook Pro 14</h3><p>Processador de 8 núcleos, 16 GB de memória e tela de 14 polegadas.</p></div>
+<p>Política de entrega: os prazos começam a contar após a confirmação do pagamento.</p>
+<h2>Vagas abertas</h2><ul><li>Analista de Suporte</li><li>Desenvolvedor Python</li></ul>
+<p>Notícia: a empresa inaugura nova filial em Belo Horizonte no próximo mês.</p>
+<footer><p>CNPJ 00.000.000/0001-00 · Rua das Flores, 100 · São Paulo/SP</p></footer>
+<p>Perguntas frequentes: o cancelamento pode ser feito a qualquer momento, sem multa.</p>
+<article><p>Webinar gratuito: como usar dados para melhorar o atendimento ao cliente. Inscreva-se.</p></article>
+<p>Avaliação do produto: chegou rápido, bem embalado e funciona perfeitamente. Recomendo!</p>
+<p>Tutorial: para configurar a impressora, instale o driver e conecte o cabo USB.</p>

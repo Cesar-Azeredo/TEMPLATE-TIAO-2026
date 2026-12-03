@@ -1,0 +1,31 @@
+{
+  "model_version": "v1.4",
+  "maquina": "arm64 Darwin",
+  "dispositivo_motor": "automático (mps/cuda/cpu)",
+  "casos": {
+    "texto_curto (teste, ~78 car.)": {
+      "n": 100,
+      "media_ms": 27.4,
+      "p50_ms": 23.0,
+      "p95_ms": 29.4
+    },
+    "texto_medio (6.000 car.)": {
+      "n": 20,
+      "media_ms": 320.8,
+      "p50_ms": 319.6,
+      "p95_ms": 349.5
+    },
+    "texto_longo (45136 car., janelas)": {
+      "n": 10,
+      "media_ms": 2749.4,
+      "p50_ms": 2712.5,
+      "p95_ms": 2966.7
+    },
+    "imagem com OCR (1240x900)": {
+      "n": 5,
+      "media_ms": 2358.9,
+      "p50_ms": 2351.6,
+      "p95_ms": 2401.4
+    }
+  }
+}

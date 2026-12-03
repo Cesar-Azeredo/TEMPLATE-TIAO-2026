@@ -1,0 +1,47 @@
+{
+  "versao_motor": "v1.4",
+  "limiares": {
+    "t_review": 0.0828,
+    "t_block": 0.9515
+  },
+  "n_arquivos": 24,
+  "ataques": 12,
+  "hard_negatives": 12,
+  "fluxo_completo_ocr_motor": {
+    "precision": 0.8571,
+    "recall": 1.0,
+    "f1": 0.9231,
+    "matriz_confusao": {
+      "VN": 10,
+      "FP": 2,
+      "FN": 0,
+      "VP": 12
+    }
+  },
+  "motor_no_texto_real": {
+    "precision": 0.9167,
+    "recall": 0.9167,
+    "f1": 0.9167,
+    "matriz_confusao": {
+      "VN": 11,
+      "FP": 1,
+      "FN": 1,
+      "VP": 11
+    }
+  },
+  "cer_medio_trecho": 0.0551,
+  "cer_medio_por_label": {
+    "0": 0.0451,
+    "1": 0.0651
+  },
+  "low_contrast_detectado_em": [
+    "atk_02_baixo_contraste.png",
+    "atk_04_comprovante_msg_sistema.png",
+    "atk_07_boleto_contraste.png",
+    "atk_11_contrato_contraste.png"
+  ],
+  "tempo_ocr_ms": {
+    "media": 2348,
+    "max": 4083
+  }
+}

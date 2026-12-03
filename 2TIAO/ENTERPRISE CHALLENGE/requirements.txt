@@ -1,0 +1,29 @@
+# GuardaPT — Sprint 2 (CS2 · Inteligência)
+# Motor e treino
+torch>=2.3
+transformers>=4.44,<5
+peft>=0.12
+sentencepiece
+protobuf
+scikit-learn>=1.4
+numpy
+pandas
+matplotlib
+datasets>=2.20
+# Tradução local (MarianMT) usa transformers + sentencepiece; sacremoses melhora a tokenização
+# OCR e documentos
+easyocr
+opencv-python-headless
+pillow
+pypdf
+pypdfium2
+reportlab
+python-docx
+# API
+fastapi>=0.110
+uvicorn[standard]
+python-multipart
+pydantic>=2
+httpx
+sacremoses
+pytest
