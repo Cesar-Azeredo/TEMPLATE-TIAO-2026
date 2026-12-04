@@ -17,4 +17,4 @@ O enunciado pede que o vídeo mostre a API com um ataque, um texto legítimo, um
 | 09 | Limitações | Slide: limitações medidas | Também medimos as limitações. Comandos curtos de conversa ainda geram falso positivo, ordens ao agente sem a palavra ignore às vezes escapam, e textos muito longos aumentam o falso positivo. Em CPU, um texto curto leva cerca de 100 milissegundos, mas uma imagem leva quase 6 segundos. |
 | 10 | Próximos passos | Slide: Sprint 3 | Na Sprint 3, vêm o portal administrativo, a revisão humana dos exemplos sintéticos, limiares por origem e uma versão mais rápida do modelo. Obrigado! |
 
-Vídeo publicado no YouTube (não listado): `COLE_O_LINK_AQUI` (o mesmo link vai no README).
+Vídeo publicado no YouTube (não listado): https://youtu.be/j7dTiYRVmzg
