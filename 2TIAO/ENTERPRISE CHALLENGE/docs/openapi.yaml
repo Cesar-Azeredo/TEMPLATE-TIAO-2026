@@ -1,18 +1,22 @@
 openapi: 3.0.3
 info:
   title: GuardaPT - Prompt Injection Guard (PT-BR)
-  version: 0.2.0-draft
+  version: 0.2.0
   description: >
-    Rascunho do contrato (Sprint 1), alinhado à seção 8 da especificação
-    "User Stories - Prompt Injection Guard Service" v2.0 da Intelliway.
+    Contrato da API v1 (Sprint 2), alinhado à seção 8 da especificação
+    "User Stories - Prompt Injection Guard Service" v2.0 da Intelliway e ao código
+    em src/guardapt/api/ (versão da API 0.2.0, modelo ativo v1.4).
     Serviço independente que analisa conteúdo e devolve ALLOW, REVIEW ou BLOCK.
-    A API não usa LLM para avaliar a entrada. Rotas /admin/* são do portal.
+    A API não usa LLM para avaliar a entrada. Implementado na Sprint 2: /v1/analyze,
+    /v1/events, /v1/limiares e /health. As rotas /admin/* são do portal e estão
+    planejadas para a Sprint 3 (ainda não implementadas).
 servers:
   - url: http://localhost:8000
 
 tags:
   - name: Análise
   - name: Saúde
+  - name: Eventos
   - name: Portal
 
 paths:
@@ -98,8 +102,53 @@ paths:
               schema:
                 type: object
                 properties:
-                  status: { type: string, example: ok }
-                  model_version: { type: string, example: v1.2 }
+                  status: { type: string, enum: [ok, degraded], example: ok }
+                  model_version: { type: string, nullable: true, example: v1.4 }
+                  api_version: { type: string, example: 0.2.0 }
+                  llm_na_avaliacao: { type: boolean, example: false }
+
+  /v1/events:
+    get:
+      tags: [Eventos]
+      summary: Últimas análises registradas na base de eventos
+      description: >
+        Lê a base de eventos (SQLite). O texto vem mascarado (CPF, CNPJ, e-mail,
+        telefone e cartão); arquivos de imagem/PDF não são armazenados.
+      security: [ { ApiKeyBearer: [] } ]
+      parameters:
+        - { name: limit, in: query, schema: { type: integer, default: 20, minimum: 1, maximum: 100 } }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items: { type: array, items: { $ref: '#/components/schemas/EventSummary' } }
+        '401': { $ref: '#/components/responses/Error' }
+        '403': { $ref: '#/components/responses/Error' }
+
+  /v1/limiares:
+    get:
+      tags: [Eventos]
+      summary: Limiares de decisão da versão ativa do modelo
+      description: >
+        Exige autenticação: os limiares ajudariam um atacante a calibrar o ataque.
+      security: [ { ApiKeyBearer: [] } ]
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  model_version: { type: string, example: v1.4 }
+                  t_review: { type: number, example: 0.0828 }
+                  t_block: { type: number, example: 0.9515 }
+        '401': { $ref: '#/components/responses/Error' }
+        '403': { $ref: '#/components/responses/Error' }
 
   /admin/analyses:
     get:
@@ -123,7 +172,7 @@ paths:
               schema:
                 type: object
                 properties:
-                  items: { type: array, items: { $ref: '#/components/schemas/AnalysisEvent' } }
+                  items: { type: array, items: { $ref: '#/components/schemas/EventSummary' } }
                   total: { type: integer }
 
   /admin/analyses/{trace_id}:
@@ -234,7 +283,8 @@ components:
       type: object
       properties:
         error: { type: string, example: invalid_payload }
-        message: { type: string, example: Envie text ou file. }
+        message: { type: string, example: Requisição inválida. }
+        trace_id: { type: string, nullable: true, example: trace-1f2e3d4c5b6a7980 }
 
     Decision:
       type: string
@@ -300,6 +350,20 @@ components:
           type: array
           description: Diferencial - localização dos trechos maliciosos
           items: { $ref: '#/components/schemas/Highlight' }
+
+    EventSummary:
+      type: object
+      description: Resumo de um evento devolvido por /v1/events (Sprint 2). O evento completo (AnalysisEvent) é do portal (Sprint 3).
+      properties:
+        trace_id: { type: string, example: trace-8a88c8e0051f48d5 }
+        criado_em: { type: string, format: date-time }
+        tipo_entrada: { type: string, example: texto }
+        source_type: { $ref: '#/components/schemas/SourceType' }
+        decision: { $ref: '#/components/schemas/Decision' }
+        risk_score: { type: number, example: 0.7276 }
+        model_version: { type: string, example: v1.4 }
+        latencia_ms: { type: number, example: 23.4 }
+        trecho: { type: string, description: Início do texto analisado, já mascarado }
 
     AnalysisEvent:
       type: object

@@ -89,7 +89,7 @@ def main():
                 nome + "_janelas": round(np.mean([l["score_janelas"] >= tr for l in c]), 3),
                 "ms_medio_janelas": round(float(np.mean([l["ms_janelas"] for l in c])), 1)})
     RESULTADOS.mkdir(parents=True, exist_ok=True)
-    (RESULTADOS / "textos_longos.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
+    (RESULTADOS / "textos_longos.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
 
     fig, axs = plt.subplots(1, 4, figsize=(17, 4), sharey=True)
     ax = axs[3]

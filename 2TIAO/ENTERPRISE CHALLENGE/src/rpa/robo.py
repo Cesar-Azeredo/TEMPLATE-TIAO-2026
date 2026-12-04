@@ -234,7 +234,7 @@ def main():
                       "DOCUMENT", api, saida, pasta)
     if a.avaliar:
         res = avaliar(regs)
-        (saida / "avaliacao_robo.json").write_text(json.dumps(res, ensure_ascii=False, indent=2))
+        (saida / "avaliacao_robo.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

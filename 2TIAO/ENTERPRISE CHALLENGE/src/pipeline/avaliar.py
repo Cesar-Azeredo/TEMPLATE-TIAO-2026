@@ -188,7 +188,7 @@ def main():
     reg["versao_ativa"] = ativa
     registry.salvar(reg)
     (RESULTADOS / "metricas.json").write_text(json.dumps({"versao_ativa": ativa, "versoes": res},
-                                                         ensure_ascii=False, indent=2))
+                                                         ensure_ascii=False, indent=2), encoding="utf-8")
     figuras(curvas, res, ativa)
     print("versão ativa:", ativa)
 
