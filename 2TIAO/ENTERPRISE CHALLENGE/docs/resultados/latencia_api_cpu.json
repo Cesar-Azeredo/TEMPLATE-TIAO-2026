@@ -1,0 +1,32 @@
+{
+  "model_version": "v1.4",
+  "maquina": "AMD64 Windows (Intel Core Ultra 9 275HX, 24 núcleos, sem GPU no motor)",
+  "dispositivo_motor": "cpu (API iniciada com GUARDAPT_DEVICE=cpu)",
+  "casos": {
+    "texto_curto (teste, ~78 car.)": {
+      "n": 60,
+      "media_ms": 76.7,
+      "p50_ms": 75.1,
+      "p95_ms": 99.3
+    },
+    "texto_medio (6.000 car.)": {
+      "n": 20,
+      "media_ms": 1845.2,
+      "p50_ms": 1835.1,
+      "p95_ms": 1947.7
+    },
+    "texto_longo (45136 car., janelas)": {
+      "n": 10,
+      "media_ms": 16327.9,
+      "p50_ms": 16559.8,
+      "p95_ms": 16816.3
+    },
+    "imagem com OCR (1240x900)": {
+      "n": 5,
+      "media_ms": 5718.1,
+      "p50_ms": 5719.1,
+      "p95_ms": 5815.6
+    }
+  },
+  "observacao": "Medido em 04/12/2026 com a API local, 1 cliente sequencial, GUARDAPT_RATE_LIMIT alto para o benchmark."
+}
