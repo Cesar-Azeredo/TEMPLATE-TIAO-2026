@@ -95,7 +95,7 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 - <b>Explicação de decisões técnicas</b>: seções 3 a 10 do [detalhamento abaixo](#-detalhamento-da-ideia-e-decisões-técnicas) (User Stories, dados, motor, arquitetura, formatos de entrada, API, portal e governança).
 
-- <b>Observações Gerais</b>: o Grupo Zion ☐ **aceita** ☐ **não aceita** participar da premiação do melhor projeto Intelliway (marcar antes da entrega).
+- <b>Observações Gerais</b>: o Grupo Zion ☑ **aceita** participar da premiação do melhor projeto Intelliway.
 
 - <b>Detalhamento da ideia</b>: seções 1 e 2 do [detalhamento abaixo](#-detalhamento-da-ideia-e-decisões-técnicas).
 
