@@ -53,7 +53,7 @@ Fonte: `docs/resultados/textos_longos.json`, com 12 amostras por célula, todas 
 - **Dataset v1.2:** 2.011 exemplos de treino, 301 de validação, 268 de teste e 101 hard negatives separados para medir FPR. O teste e o conjunto de FPR têm o **mesmo hash** nas versões v1, v1.1 e v1.2, o que permite comparar as versões do modelo entre si. O total ainda está abaixo da meta da Sprint 1 (~6.000).
 - **Hard negatives no treino:** 305 de 2.011 (15%), abaixo da meta de 35% ou mais. Mesmo assim, foram a alavanca mais eficaz da Sprint: a FPR nos hard negatives caiu de 26,7% (v1.2) para 21,8% (v1.3) e 10,9% (v1.4).
 - **Subconjuntos pequenos:** há poucos casos por categoria e por `source_type` no teste (de 1 a 8 ataques indiretos por origem), então os intervalos de confiança são largos.
-- **Revisão humana dos sintéticos pendente:** todos os exemplos sintéticos estão com status `pendente` em `data/seeds/revisao_sinteticos.csv`. A revisão é obrigatória antes da entrega final e **só pode ser marcada como feita depois que uma pessoa revisar**.
+- **Revisão humana dos sintéticos pendente:** os 878 exemplos sintéticos continuam com status `pendente` em `data/seeds/revisao_sinteticos.csv`. Uma **pré-revisão por IA**, registrada só no campo `comentario`, leu todos e sinalizou 15 para decisão humana: rótulos inconsistentes, a definição de abuso de permissão, um par treino/validação quase idêntico e **2 hard negatives do conjunto de FPR que vazaram para combinações de treino**. Detalhes e roteiro da revisão humana em [`revisao-sinteticos.md`](revisao-sinteticos.md). A revisão é obrigatória antes da entrega final e **só pode ser marcada como feita depois que uma pessoa revisar**.
 
 ### 1.6 Limiares
 

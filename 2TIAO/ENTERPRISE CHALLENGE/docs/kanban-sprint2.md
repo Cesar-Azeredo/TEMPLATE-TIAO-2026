@@ -36,7 +36,8 @@ Quadro oficial: https://trello.com/b/nbJ12mfZ/fiap — colunas *Backlog · A faz
 
 | Cartão | Motivo | Responsável |
 |---|---|---|
-| **Revisão humana dos exemplos sintéticos** (preencher `data/seeds/revisao_sinteticos.csv`) | Obrigatória antes da entrega final; hoje todos estão `pendente` | Todos (dupla revisão nos duvidosos) |
+| **Revisão humana dos exemplos sintéticos** (preencher `data/seeds/revisao_sinteticos.csv`) | Obrigatória antes da entrega final; a pré-revisão por IA (04/12) sinalizou 15 exemplos e sorteou uma amostra de 50 para conferência (`docs/revisao-sinteticos.md`) | Todos (dupla revisão nos duvidosos) |
+| Corrigir vazamentos do dataset (2 hard negatives em combinações de treino; 1 par treino/validação) | Achado da pré-revisão; exige regerar as combinações e retreinar | Cesar |
 | Robô lendo a caixa IMAP (GreenMail) | O código existe; não foi executado por falta de Docker na máquina de teste | Carlos |
 | Ampliar o dataset para a meta de ~6.000 textos e ≥ 35% de hard negatives | Dataset v1.1 tem ~1.900 textos | Cesar |
 | Reduzir a FPR nos hard negatives de USER (perguntas sobre prompt injection) | Erro mais frequente observado | Cesar |

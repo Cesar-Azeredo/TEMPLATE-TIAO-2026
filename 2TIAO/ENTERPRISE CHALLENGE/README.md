@@ -145,7 +145,7 @@ As limitações e os riscos estão em [`docs/riscos.md`](docs/riscos.md). Os pri
 
 - **Falsos positivos em comandos curtos de conversa:** FPR de 23,5% nos hard negatives de USER.
 - **Ordens ao agente sem verbo de anulação escapam.**
-- **Revisão humana dos sintéticos ainda pendente.**
+- **Revisão humana dos sintéticos ainda pendente.** Uma pré-revisão por IA sinalizou 15 exemplos para decisão do grupo, entre eles 2 hard negatives que vazaram para o treino ([`docs/revisao-sinteticos.md`](docs/revisao-sinteticos.md)).
 
 
 ## 💡 Detalhamento da ideia e decisões técnicas
