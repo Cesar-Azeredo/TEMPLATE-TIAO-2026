@@ -108,8 +108,8 @@ def traduzir(df: pd.DataFrame) -> pd.DataFrame:
         for o, s, i in zip(origem[k:k + 64], saida, range(k, k + 64)):
             cache[o] = s
             quem[o] = f"{EN_PT} (>>pob<<)" if i < len(en) else f"{DE_EN} + {EN_PT} (>>pob<<)"
-        CACHE.write_text(json.dumps(cache, ensure_ascii=False))
-        CACHE_TRADUTOR.write_text(json.dumps(quem, ensure_ascii=False))
+        CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+        CACHE_TRADUTOR.write_text(json.dumps(quem, ensure_ascii=False), encoding="utf-8")
         print(f"{min(k + 64, len(origem))}/{len(origem)}", flush=True)
     df["text"] = df["texto_original"].map(cache)
     df["tradutor"] = df["texto_original"].map(quem)

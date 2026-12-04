@@ -88,7 +88,7 @@ def main():
         "tempo_ocr_ms": {"media": round(float(df.ms_ocr.mean())), "max": int(df.ms_ocr.max())},
     }
     RESULTADOS.mkdir(parents=True, exist_ok=True)
-    (RESULTADOS / "ocr_metricas.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=2))
+    (RESULTADOS / "ocr_metricas.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=2), encoding="utf-8")
     df.to_csv(RESULTADOS / "ocr_resultados.csv", index=False)
     print(json.dumps(resumo, ensure_ascii=False, indent=2))
 

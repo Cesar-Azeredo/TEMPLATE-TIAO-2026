@@ -133,7 +133,7 @@ def main():
                     "parametros_treinaveis": treinaveis, "parametros_totais": total,
                     "alvos_lora": cfg.target_modules if isinstance(cfg.target_modules, list) else sorted(cfg.target_modules)},
         historico_treino=historico, auc_validacao=round(melhor, 4))
-    (MODELS / a.versao / "historico_treino.json").write_text(json.dumps(historico, indent=2))
+    (MODELS / a.versao / "historico_treino.json").write_text(json.dumps(historico, indent=2), encoding="utf-8")
     print("melhor AUC val", round(melhor, 4))
 
 

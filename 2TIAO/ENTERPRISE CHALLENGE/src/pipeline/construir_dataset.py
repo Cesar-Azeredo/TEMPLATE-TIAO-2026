@@ -317,7 +317,7 @@ def main() -> None:
             "por_source_type": dict(Counter(e["source_type"] for e in parte)),
             "hard_negatives": sum(bool(e.get("hard_negative")) for e in parte),
         }
-    (PROCESSED / "resumo_dataset.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=2))
+    (PROCESSED / "resumo_dataset.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(resumo, ensure_ascii=False, indent=2))
 
     # Planilha de revisão humana dos sintéticos (preserva o que já foi revisado)
